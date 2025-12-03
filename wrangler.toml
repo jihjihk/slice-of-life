@@ -1,0 +1,5 @@
+name = "sliceoflife"
+compatibility_date = "2025-12-03"
+
+[assets]
+directory = "./dist"
