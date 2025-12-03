@@ -1,4 +1,6 @@
-# SliceOfLife - Personalized NYC Events
+# Slice of Life - Personalized NYC Events
+
+Deployed here: [Slice of Life]([https://pages.github.com/](https://slice-of-life.jihyunkim2328.workers.dev/)
 
 A weekly AI-powered newsletter platform that recommends NYC events, pop-ups, concerts, and activities based on your interests, neighborhoods, and preferences.
 
